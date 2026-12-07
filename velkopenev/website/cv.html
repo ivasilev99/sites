@@ -141,6 +141,11 @@
   .certs a { border-bottom: 1px solid rgba(201,160,99,.6); transition: color .15s; }
   .certs a:hover { color: #9a7337; }
 
+  .contact .web a { color: var(--gold); font-weight: 600; text-decoration: underline; text-decoration-color: rgba(201,160,99,.5); text-underline-offset: 3px; display: inline-flex; align-items: center; gap: .3rem; }
+  .contact .web a:hover { text-decoration-color: var(--gold); }
+  .contact .web > svg.i { color: var(--gold); }
+  .contact .web .web__arrow { font-size: .9em; color: var(--gold); transition: transform .2s; }
+  .contact .web a:hover .web__arrow { transform: translate(2px, -2px); }
   .credit { font-size: .62rem; color: #8b8d85; margin-top: .2rem; }
   .credit a { text-decoration: underline; text-underline-offset: 2px; }
   .screen-only { }
@@ -202,6 +207,7 @@
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21.5 16.6v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 3.8 2 2 0 0 1 3.6 1.6h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.5 9.5a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1z"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5.5-7.5 11.5-7.5 11.5S4.5 15.5 4.5 10a7.5 7.5 0 0 1 15 0z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.5a4.8 4.8 0 0 0 7.2.5l3-3a4.8 4.8 0 0 0-6.8-6.8l-1.7 1.7"/><path d="M14 10.5a4.8 4.8 0 0 0-7.2-.5l-3 3a4.8 4.8 0 0 0 6.8 6.8l1.7-1.7"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z"/></symbol>
   <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20.5c0-3.8 2.9-6 6.5-6s6.5 2.2 6.5 6"/><path d="M15.5 4.6a3.6 3.6 0 0 1 0 6.8M21.5 20.5c0-3-1.7-5-4.2-5.7"/></symbol>
@@ -252,7 +258,7 @@
         <li><svg class="i"><use href="#i-mail"/></svg><a href="mailto:velko_penev@abv.bg">velko_penev@abv.bg</a></li>
         <li><svg class="i"><use href="#i-pin"/></svg>Sofia, Bulgaria</li>
         <li><svg class="i"><use href="#i-link"/></svg><a href="https://www.linkedin.com/in/velko-penev-b3218897/" rel="noopener">linkedin.com/in/velko-penev</a></li>
-        <li><svg class="i"><use href="#i-globe"/></svg><a href="index.html">Velko Penev website</a></li>
+        <li class="web"><svg class="i"><use href="#i-globe"/></svg><a href="index.html">Velko Penev website<svg class="i web__arrow"><use href="#i-out"/></svg></a></li>
       </ul>
 
       <div class="side-h"><span class="ring"><svg class="i"><use href="#i-heart"/></svg></span><h2>About me</h2></div>
