@@ -1,14 +1,23 @@
-# velkopenev
+# Velko Penev – CV site
 
-| Folder | What |
-|---|---|
-| [`website/`](website/) | Velko Penev's CV site: static pages, generator (`website/_build/`) and AWS hosting (`website/infra/`, S3 + CloudFront in Frankfurt). Same structure as `ivan-vasilev-cv-site`. |
+A multi-page personal site plus a one-page CV, in navy (taken from the portrait background) and gold.
 
-Run it locally:
+Pages (`website/`):
+- `index.html` – home: hero, what I do, numbers, recent roles, quote, contact band
+- `about.html` – story, education, certificates (PSM I opens in a popup), languages, work outside the office
+- `experience.html` – full career timeline, expertise, HR systems
+- `approach.html` – four working habits, psychotherapy practice
+- `cv.html` – the one-page CV; opening it with `?pdf` scales it to exactly one A4 page
+- `contact.html` – email, LinkedIn, CV download and an email panel (Open email / Copy address); no mail server needed
 
-```bash
-cd website && python3 -m http.server 8091
-```
+Build:
+- Page sources are in `website/_build/pages/*.html`; the shared head, nav, icons and footer are in `website/_build/build.py`.
+  Edit a source, then run `python3 website/_build/build.py`. `cv.html` is edited directly.
+- `website/_build/cv.sh` renders `website/assets/cv/Velko-Penev-CV.pdf` (public, no phone) from `cv.html` with headless Chrome.
+  For the private copy with the phone number: `VELKO_PHONE="+359 ..." website/_build/cv.sh "<path>.pdf"`.
+  The phone number is never committed.
+- Styles: `website/assets/css/site.css` (site) and inline CSS in `cv.html` (CV). Script: `website/assets/js/site.js`.
+- Static files only. Hosting is S3 + CloudFront in eu-central-1 (OpenTofu in `website/infra/`):
+  `tofu apply` once in `website/infra/`, then `./website/infra/deploy.sh` from this folder. See `website/infra/README.md`.
 
-Rebuild pages: `cd website && node _build/build.mjs`
-Rebuild the CV PDF: `VELKO_PHONE="+359 ..." website/_build/cv.sh "<path for the copy with phone>.pdf"` (the phone is never committed; without `VELKO_PHONE` only the public copy is rendered).
+Photo credits (in every page footer): Sofia skyline by Luca Volpi, CC BY-SA 2.0; Business Park Sofia by TerraKatya, CC BY-SA 4.0; both via Wikimedia Commons.

@@ -1,32 +1,9 @@
 .DS_Store
-
-# Design-tool scratch (checks, Chrome profile) and screenshots
-.taste-skill/
-shots/
-
-# Design-library files copied into website/assets/ that the site never loads
-website/assets/backgrounds/
-website/assets/components/
-website/assets/diagrams/
-website/assets/effects/
-website/assets/layout/
-website/assets/moments/
-website/assets/motion/
-website/assets/objects/
-website/assets/photos/
-website/assets/scenes/
-website/assets/ui/
-website/assets/icons/demo/
-website/assets/starter.html
-website/assets/system.css
-website/assets/system.js
+*(with phone).pdf
+.cv-render.html
 
 # OpenTofu state and local vars
 website/infra/.terraform/
 website/infra/*.tfstate
 website/infra/*.tfstate.*
 website/infra/terraform.tfvars
-
-# Private copy of the CV with the phone number
-*(with phone).pdf
-.cv-render.html

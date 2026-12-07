@@ -1,28 +1,28 @@
 #!/usr/bin/env bash
-# Renders _build/cv.html to PDF with headless Chrome.
+# Renders the site page (cv.html?pdf, scaled to one A4 page) to PDF with headless Chrome.
 #   public copy (no phone) -> assets/cv/Velko-Penev-CV.pdf (served by the site)
-#   full copy (with phone) -> $1, default ~/Downloads/Velko Penev CV.pdf
+#   full copy (with phone) -> $1, only when VELKO_PHONE is set:
+#   VELKO_PHONE="+359 ..." _build/cv.sh "<full copy path>"
+# The phone number is never committed.
 set -euo pipefail
-HERE="$(cd "$(dirname "$0")" && pwd)"
-WEB="$(dirname "$HERE")"
+WEB="$(cd "$(dirname "$0")/.." && pwd)"
 FULL="${1:-$HOME/Downloads/Velko Penev CV.pdf}"
 CHROME="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
 PROFILE="$(mktemp -d)"
-trap 'rm -rf "$PROFILE"' EXIT
+SRC="$WEB/.cv-render.html"
+trap 'rm -rf "$PROFILE" "$SRC"' EXIT
 
-# The phone number is never committed: pass it in VELKO_PHONE for the full copy.
-#   VELKO_PHONE="+359 ..." _build/cv.sh "<full copy path>"
 render() {
   "$CHROME" --headless=new --disable-gpu --no-first-run --user-data-dir="$PROFILE" \
-    --no-pdf-header-footer --virtual-time-budget=3000 \
-    --print-to-pdf="$2" "file://$SRC$1" 2>/dev/null
+    --no-pdf-header-footer --virtual-time-budget=6000 \
+    --print-to-pdf="$2" "file://$1?pdf" 2>/dev/null
 }
 
-# Render from a temp copy beside the original's assets; the phone is filled in only there.
-SRC="$HERE/.cv-render.html"
-trap 'rm -rf "$PROFILE" "$SRC"' EXIT
-sed "s|{{PHONE}}|${VELKO_PHONE:-}|" "$HERE/cv.html" > "$SRC"
-
-render "?public" "$WEB/assets/cv/Velko-Penev-CV.pdf"
-if [ -n "${VELKO_PHONE:-}" ]; then render "" "$FULL"; echo "full:   $FULL"; else echo "full:   skipped (set VELKO_PHONE)"; fi
+render "$WEB/cv.html" "$WEB/assets/cv/Velko-Penev-CV.pdf"
 echo "public: $WEB/assets/cv/Velko-Penev-CV.pdf"
+if [ -n "${VELKO_PHONE:-}" ]; then
+  sed -e "s|class=\"only-full\" hidden|class=\"only-full\"|" -e "s|{{PHONE}}|${VELKO_PHONE}|" "$WEB/cv.html" > "$SRC"
+  render "$SRC" "$FULL"; echo "full:   $FULL"
+else
+  echo "full:   skipped (set VELKO_PHONE)"
+fi

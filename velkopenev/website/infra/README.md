@@ -47,7 +47,7 @@ Without a domain, the site is live at the `url` output (`https://dxxxx.cloudfron
 
 The script:
 
-1. rebuilds the pages (`node _build/build.mjs`);
+1. rebuilds the pages (`python3 _build/build.py`);
 2. copies only the site files to a temporary folder (git-tracked files under `website/`,
    minus `_build/` and `infra/`);
 3. syncs them to S3 with `--delete`. Images, fonts and PDFs are cached for a week; HTML, CSS and JS

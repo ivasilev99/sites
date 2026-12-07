@@ -1,0 +1,378 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV | Velko Penev, Senior HR Business Partner</title>
+<meta name="description" content="Velko Penev, Senior HR Business Partner in Sofia. 12 years in recruitment and HR across software and fintech, with a background in psychology and psychodrama.">
+<meta property="og:title" content="Velko Penev | Senior HR Business Partner">
+<meta property="og:description" content="HR business partner for software and fintech teams in Sofia, with a psychology background.">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f2536">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>if (/[?&]pdf\b/.test(location.search)) document.documentElement.classList.add('pdf')</script>
+<style>
+  :root {
+    --olive: #0f2536; --olive-2: #163349; --olive-line: rgba(255,255,255,.18);
+    --sage: #8fb4c8; --gold: #c9a063; --gold-soft: #e7d6b6;
+    --paper: #f8f7f3; --ink: #262826; --muted: #63665f; --line: #dedbd2;
+    --side-ink: #e8edf0; --side-muted: #aebfca;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { font-size: 16px; -webkit-text-size-adjust: 100%; }
+  body { font-family: Montserrat, system-ui, sans-serif; color: var(--ink); background: #d6dce1; line-height: 1.5; -webkit-font-smoothing: antialiased; }
+  [hidden] { display: none !important; }
+  a { color: inherit; text-decoration: none; }
+  ul { list-style: none; }
+  svg.i { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .skip { position: absolute; left: -999px; top: 0; background: #fff; padding: .5rem 1rem; z-index: 10; }
+  .skip:focus { left: 1rem; top: 1rem; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+  .page { width: 100%; max-width: 75rem; margin: 2rem auto; background: var(--paper); box-shadow: 0 20px 60px rgba(10,26,39,.22); overflow: hidden; }
+
+  /* ---------- header band ---------- */
+  .hero { position: relative; height: 28.5rem; background: var(--olive); color: #fff; overflow: hidden; }
+  .hero__portrait { position: absolute; inset: 0 auto 0 0; width: 21.5rem; clip-path: polygon(0 0, 100% 0, 74% 100%, 0 100%); }
+  .hero__portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; display: block; }
+  .hero__city { position: absolute; inset: 0 0 0 auto; width: 24rem; clip-path: polygon(38% 0, 100% 0, 100% 100%, 8% 100%); }
+  .hero__city img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; display: block; }
+  .hero__city::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,37,54,0) 40%, rgba(15,37,54,.92) 82%), linear-gradient(90deg, rgba(15,37,54,.55), rgba(15,37,54,0) 45%); }
+  .hero__lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .hero__lines line { stroke: var(--gold); stroke-width: 2; vector-effect: non-scaling-stroke; }
+  .hero__text { position: absolute; left: 19.5rem; top: 2.4rem; width: 33rem; z-index: 2; }
+  .hero__text h1 { padding-left: 1.9rem; }
+  .hero__first { font-family: Oswald, sans-serif; font-weight: 400; font-size: 3.2rem; letter-spacing: .14em; line-height: 1; }
+  .hero__last { font-family: Oswald, sans-serif; font-weight: 600; font-size: 5.6rem; color: var(--sage); letter-spacing: .02em; line-height: .95; margin-top: .25rem; }
+  .ribbon { display: inline-block; margin-top: 1rem; background: linear-gradient(90deg, #b88d52, var(--gold) 50%, #d8b47a); color: #1f241f; font-weight: 600; font-size: .86rem; letter-spacing: .12em; text-transform: uppercase; white-space: nowrap; padding: .45rem 2.2rem .45rem 1rem; clip-path: polygon(0 0, 100% 0, calc(100% - 1.1rem) 100%, 0 100%); }
+  .ribbon span { opacity: .55; margin: 0 .5rem; }
+  .hero__lead { margin-top: .9rem; font-size: .92rem; line-height: 1.55; color: rgba(255,255,255,.88); max-width: 31rem; }
+  .traits { position: absolute; left: 19.5rem; right: 1.75rem; bottom: 1.6rem; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; z-index: 2; }
+  .trait { display: flex; gap: .7rem; align-items: flex-start; }
+  .trait svg.i { font-size: 2.1rem; color: var(--gold); stroke-width: 1.5; }
+  .trait b { display: block; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 600; }
+  .trait small { display: block; font-size: .74rem; line-height: 1.4; color: rgba(255,255,255,.72); margin-top: .15rem; }
+  .actions { position: absolute; right: 1.75rem; top: 1.5rem; display: flex; gap: .6rem; z-index: 3; }
+  .btn { display: inline-flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .6rem 1.1rem; border-radius: 999px; font-size: .85rem; font-weight: 600; letter-spacing: .02em; transition: transform .15s ease, background .15s ease, box-shadow .15s ease; }
+  .btn svg.i { font-size: 1.05rem; }
+  .btn--gold { background: var(--gold); color: #1f241f; }
+  .btn--gold:hover { background: #d6ae70; transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.25); }
+  .btn--ghost { background: rgba(15,37,54,.7); color: #fff; border: 1px solid rgba(255,255,255,.45); backdrop-filter: blur(6px); }
+  .btn--ghost:hover { background: rgba(15,37,54,.9); transform: translateY(-2px); }
+  .btn:active { transform: translateY(0) scale(.98); }
+
+  /* ---------- body columns ---------- */
+  .cols { display: grid; grid-template-columns: 21rem 1fr; }
+  .cols > * { min-width: 0; }
+  .side { background: var(--olive); color: var(--side-ink); padding: 1.6rem 1.6rem 0; display: flex; flex-direction: column; }
+  .main { padding: 1.6rem 2.2rem 1rem; }
+
+  .side-h { display: flex; align-items: center; gap: .8rem; margin: 1.15rem 0 .6rem; }
+  .side-h:first-child { margin-top: 0; }
+  .side-h .ring { width: 2.3rem; height: 2.3rem; border: 1.5px solid rgba(255,255,255,.75); border-radius: 50%; display: grid; place-items: center; font-size: 1.25rem; }
+  .side-h h2 { flex: 1; font-size: .98rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding-bottom: .45rem; border-bottom: 1px solid var(--olive-line); }
+  .side p { font-size: .82rem; line-height: 1.55; color: var(--side-ink); }
+
+  .contact li { display: flex; align-items: center; gap: .85rem; font-size: .82rem; padding: .18rem 0; }
+  .contact svg.i { font-size: 1.05rem; color: #fff; }
+  .contact a:hover { color: var(--gold); }
+  .checks li { display: flex; gap: .55rem; align-items: flex-start; font-size: .8rem; padding: .1rem 0; }
+  .checks svg.i { font-size: 1rem; color: var(--gold); margin-top: .15rem; }
+
+  .bars li { display: grid; grid-template-columns: 1fr 6.5rem; align-items: center; gap: .75rem; font-size: .8rem; padding: .12rem 0; }
+  .bar { height: .4rem; background: rgba(255,255,255,.16); border-radius: 1rem; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: var(--v); background: linear-gradient(90deg, #b88d52, var(--gold)); border-radius: 1rem; }
+  .bars small { color: var(--side-muted); font-size: .74rem; margin-left: .35rem; }
+
+  .beyond { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; text-align: center; }
+  .beyond svg.i { font-size: 2rem; stroke-width: 1.4; margin: 0 auto .35rem; display: block; }
+  .beyond li { font-size: .72rem; line-height: 1.3; color: var(--side-ink); }
+
+  .quote { margin: 1.2rem -1.6rem 0; margin-top: auto; background: var(--gold-soft); color: #2d3029; padding: 1rem 1.6rem 1.05rem; display: flex; gap: .9rem; align-items: flex-start; }
+  .quote .q { font-family: Georgia, serif; font-size: 3.4rem; line-height: .8; color: var(--olive); font-weight: 700; }
+  .quote p { font-size: .8rem; line-height: 1.55; font-style: italic; color: #2d3029; }
+  .side-spacer { height: 1.2rem; flex: none; }
+
+  .main-h { display: flex; align-items: center; gap: .9rem; margin-bottom: .7rem; }
+  .main-h .dot { width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--olive); color: #fff; display: grid; place-items: center; font-size: 1.2rem; flex: none; }
+  .main-h h2 { font-size: 1.02rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; position: relative; padding-bottom: .35rem; }
+  .main-h h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 1.6rem; height: 2px; background: var(--gold); }
+  .block { padding-bottom: .95rem; margin-bottom: .95rem; border-bottom: 1px solid var(--line); }
+  .block:last-of-type { border-bottom: 0; }
+  .main p.lead { font-size: .84rem; line-height: 1.55; color: #3a3d38; }
+
+  .tl { position: relative; }
+  .tl::before { content: ""; position: absolute; left: 7.95rem; top: .5rem; bottom: .6rem; width: 2px; background: var(--gold); opacity: .75; }
+  .tl > li { display: grid; grid-template-columns: 7rem 1fr; column-gap: 2rem; position: relative; padding-bottom: .6rem; }
+  .tl > li:last-child { padding-bottom: 0; }
+  .tl > li::before { content: ""; position: absolute; left: 7.62rem; top: .3rem; width: .7rem; height: .7rem; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px var(--paper); }
+  .tl .when { font-size: .76rem; color: var(--muted); padding-top: .05rem; white-space: nowrap; }
+  .tl h3 { font-size: .84rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.3; }
+  .tl .org { font-size: .76rem; color: var(--muted); margin-top: 0; }
+  .tl ul.b { margin-top: .15rem; }
+  .tl ul.b li { position: relative; padding-left: .95rem; font-size: .77rem; line-height: 1.42; color: #3a3d38; }
+  .tl ul.b li::before { content: ""; position: absolute; left: .2rem; top: .58rem; width: .28rem; height: .28rem; border-radius: 50%; background: #6d7266; }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .two > div + div { border-left: 1px solid var(--line); padding-left: 2rem; }
+  .dots li { display: grid; grid-template-columns: 1fr auto; align-items: center; font-size: .78rem; padding: .08rem 0; }
+  .dots .d { display: flex; gap: .25rem; }
+  .dots .d i { width: .62rem; height: .62rem; border-radius: 50%; background: #dcd6c8; }
+  .dots .d i.on { background: var(--gold); }
+  .certs li { display: flex; gap: .55rem; align-items: flex-start; font-size: .77rem; line-height: 1.3; padding: .1rem 0; }
+  .certs svg.i { font-size: 1rem; color: var(--gold); margin-top: .05rem; }
+  .certs small { display: block; color: var(--muted); font-size: .74rem; }
+  .certs a { border-bottom: 1px solid rgba(201,160,99,.6); transition: color .15s; }
+  .certs a:hover { color: #9a7337; }
+
+  .credit { font-size: .62rem; color: #8b8d85; margin-top: .2rem; }
+  .credit a { text-decoration: underline; text-underline-offset: 2px; }
+  .screen-only { }
+  .pdf .screen-only { display: none !important; }
+
+  /* ---------- the A4 PDF: the same page, scaled to 794 x 1123 px ---------- */
+  @page { size: A4; margin: 0; }
+  html.pdf { font-size: 10.587px; }
+  html.pdf body { background: var(--paper); }
+  html.pdf .page { margin: 0; width: 75rem; height: 106.07rem; box-shadow: none; display: flex; flex-direction: column; }
+  html.pdf .cols { flex: 1; min-height: 0; }
+  @media print { html:not(.pdf) .screen-only { display: none; } html:not(.pdf) .page { margin: 0; box-shadow: none; } }
+
+  /* ---------- tablets and phones (never the PDF) ---------- */
+  @media (max-width: 1240px) { html:not(.pdf) .page { margin: 0; box-shadow: none; } }
+  @media (max-width: 1080px) {
+    html:not(.pdf) .hero__city, html:not(.pdf) .hero__lines line + line { display: none; }
+    html:not(.pdf) .hero__text { width: auto; right: 2rem; }
+    html:not(.pdf) .hero__last { font-size: 5.2rem; }
+    html:not(.pdf) .traits { grid-template-columns: repeat(2, 1fr); gap: .9rem 1.25rem; bottom: 1.4rem; }
+    html:not(.pdf) .hero { height: 34rem; }
+  }
+  @media (max-width: 860px) {
+    html:not(.pdf) .hero { height: auto; padding-bottom: 2rem; }
+    html:not(.pdf) .hero__portrait { position: relative; width: 100%; height: 26rem; clip-path: polygon(0 0, 100% 0, 100% 86%, 0 100%); }
+    html:not(.pdf) .hero__city, html:not(.pdf) .hero__lines { display: none; }
+    html:not(.pdf) .hero__text, html:not(.pdf) .traits { position: relative; left: auto; right: auto; top: auto; bottom: auto; width: auto; padding: 0 1.5rem; }
+    html:not(.pdf) .hero__text { margin-top: 1rem; }
+    html:not(.pdf) .hero__text h1 { padding-left: 0; }
+    html:not(.pdf) .hero__first { font-size: 2.6rem; }
+    html:not(.pdf) .hero__last { font-size: 4.2rem; }
+    html:not(.pdf) .ribbon { font-size: .78rem; letter-spacing: .08em; white-space: normal; }
+    html:not(.pdf) .traits { margin-top: 1.75rem; }
+    html:not(.pdf) .actions { position: relative; right: auto; top: auto; padding: 1.5rem 1.5rem 0; flex-wrap: wrap; }
+    html:not(.pdf) .actions .btn { flex: 1 1 12rem; justify-content: center; }
+    html:not(.pdf) .cols { grid-template-columns: 1fr; }
+    html:not(.pdf) .side { order: 2; padding: 2rem 1.5rem 0; }
+    html:not(.pdf) .main { padding: 2rem 1.5rem; }
+    html:not(.pdf) .quote { margin: 1.6rem -1.5rem 0; padding: 1.25rem 1.5rem; }
+    html:not(.pdf) .two { grid-template-columns: 1fr; gap: 1.5rem; }
+    html:not(.pdf) .two > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 1.5rem; }
+  }
+  @media (max-width: 480px) {
+    html:not(.pdf) .traits { grid-template-columns: 1fr; }
+    html:not(.pdf) .tl::before { left: .3rem; }
+    html:not(.pdf) .tl > li { grid-template-columns: minmax(0, 1fr); padding-left: 1.6rem; }
+    html:not(.pdf) .tl > li::before { left: -.03rem; }
+    html:not(.pdf) .hero__last { font-size: 3.6rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the CV</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5.5A2.5 2.5 0 0 1 10.5 3h3A2.5 2.5 0 0 1 16 5.5V7M3 13h18"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9.5 12 5l10 4.5L12 14z"/><path d="M6 11.5V16c3.5 2.6 8.5 2.6 12 0v-4.5M22 9.5V15"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21.5 16.6v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 3.8 2 2 0 0 1 3.6 1.6h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.5 9.5a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5.5-7.5 11.5-7.5 11.5S4.5 15.5 4.5 10a7.5 7.5 0 0 1 15 0z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.5a4.8 4.8 0 0 0 7.2.5l3-3a4.8 4.8 0 0 0-6.8-6.8l-1.7 1.7"/><path d="M14 10.5a4.8 4.8 0 0 0-7.2-.5l-3 3a4.8 4.8 0 0 0 6.8 6.8l1.7-1.7"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20.5c0-3.8 2.9-6 6.5-6s6.5 2.2 6.5 6"/><path d="M15.5 4.6a3.6 3.6 0 0 1 0 6.8M21.5 20.5c0-3-1.7-5-4.2-5.7"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.4 5a5.3 5.3 0 0 0-7.5 0L12 5.9l-.9-.9a5.3 5.3 0 0 0-7.5 7.5L12 21l8.4-8.5a5.3 5.3 0 0 0 0-7.5z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 21l1.9-5.1A8.4 8.4 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M8 17v-5M12.5 17V8M17 17v-7"/></symbol>
+  <symbol id="i-cycle" viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-2.6-6.1L20.5 8.5"/><path d="M20.5 3.5v5h-5"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.2 2.8 2.8 5.2-5.6"/></symbol>
+  <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="3.5" width="19" height="13" rx="2"/><path d="M8 21h8M12 16.5V21"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="5.5"/><path d="M8.6 12.9 7.5 21.5 12 19l4.5 2.5-1.1-8.6"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.7 3.9 5.9 3.9 9.5s-1.3 6.8-3.9 9.5c-2.6-2.7-3.9-5.9-3.9-9.5S9.4 5.2 12 2.5z"/></symbol>
+  <symbol id="i-masks" viewBox="0 0 24 24"><path d="M3 4.5c2.6 1 5.4 1 8 0v6a4 4 0 0 1-8 0z"/><path d="M5.5 8.2h.01M8.5 8.2h.01M5.6 11.6a2 2 0 0 0 2.8 0"/><path d="M13 9.5c2.6 1 5.4 1 8 0v6a4 4 0 0 1-8 0z"/><path d="M15.5 13.2h.01M18.5 13.2h.01M15.6 17.4a2 2 0 0 1 2.8 0"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v12M7 10.5l5 5 5-5M4 20.5h16"/></symbol>
+</svg>
+
+<div class="page">
+  <header class="hero">
+    <div class="hero__portrait"><img src="assets/img/velko.jpg" width="800" height="800" alt="Portrait of Velko Penev smiling, in a dark leather jacket"></div>
+    <div class="hero__city"><img src="assets/img/sofia-skyline.jpg" srcset="assets/img/sofia-skyline-900.jpg 900w, assets/img/sofia-skyline.jpg 1600w" sizes="(max-width: 860px) 1px, 400px" width="1600" height="1200" alt="Sofia at sunset, seen over the boulevards towards Vitosha"></div>
+    <svg class="hero__lines" viewBox="0 0 1200 480" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="358" y1="0" x2="268" y2="480"/>
+      <line x1="1000" y1="-10" x2="900" y2="300"/>
+    </svg>
+
+    <div class="actions screen-only">
+      <a class="btn btn--ghost" href="index.html"><svg class="i"><use href="#i-back"/></svg>Back to site</a>
+      <a class="btn btn--gold" href="assets/cv/Velko-Penev-CV.pdf" download><svg class="i"><use href="#i-download"/></svg>Download PDF</a>
+    </div>
+
+    <div class="hero__text">
+      <h1><span class="hero__first">VELKO</span><br><span class="hero__last">PENEV</span></h1>
+      <p class="ribbon">Senior HR Business Partner<span>|</span>Tech &amp; Fintech</p>
+      <p class="hero__lead">12 years in recruitment and HR across software and fintech companies in Sofia. Partner to managers of 300+ employees at PROS, with a psychology and psychodrama background that shapes how I handle people, conflict and change.</p>
+    </div>
+
+    <ul class="traits">
+      <li class="trait"><svg class="i"><use href="#i-chat"/></svg><div><b>Listens first</b><small>Psychology and psychodrama since 2008</small></div></li>
+      <li class="trait"><svg class="i"><use href="#i-chart"/></svg><div><b>Analytical</b><small>Pay reviews, budgets and forecasts</small></div></li>
+      <li class="trait"><svg class="i"><use href="#i-users"/></svg><div><b>Trusted partner</b><small>For managers and global leadership</small></div></li>
+      <li class="trait"><svg class="i"><use href="#i-cycle"/></svg><div><b>Change-ready</b><small>Steady through reorganizations</small></div></li>
+    </ul>
+  </header>
+
+  <div class="cols">
+    <aside class="side" aria-label="Contact and skills">
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-user"/></svg></span><h2>Contact</h2></div>
+      <ul class="contact">
+        <li class="only-full" hidden><svg class="i"><use href="#i-phone"/></svg>{{PHONE}}</li>
+        <li><svg class="i"><use href="#i-mail"/></svg><a href="mailto:velko_penev@abv.bg">velko_penev@abv.bg</a></li>
+        <li><svg class="i"><use href="#i-pin"/></svg>Sofia, Bulgaria</li>
+        <li><svg class="i"><use href="#i-link"/></svg><a href="https://www.linkedin.com/in/velko-penev-b3218897/" rel="noopener">linkedin.com/in/velko-penev</a></li>
+      </ul>
+
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-heart"/></svg></span><h2>About me</h2></div>
+      <p>Psychologist by training, psychodrama practitioner since 2008 and, since March 2026, assistant psychotherapist at Kamino Center. In HR that means I listen first, then help managers and people find a way forward together.</p>
+
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-star"/></svg></span><h2>Areas of expertise</h2></div>
+      <ul class="checks">
+        <li><svg class="i"><use href="#i-check"/></svg>HR business partnering</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Organizational change</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Employee relations &amp; conflict</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Performance &amp; compensation cycles</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Workforce planning &amp; forecasting</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Talent acquisition &amp; assessment</li>
+        <li><svg class="i"><use href="#i-check"/></svg>Employee engagement &amp; HRIS</li>
+      </ul>
+
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-users"/></svg></span><h2>Soft skills</h2></div>
+      <ul class="bars">
+        <li>Active listening<span class="bar"><i style="--v:95%"></i></span></li>
+        <li>Conflict resolution<span class="bar"><i style="--v:90%"></i></span></li>
+        <li>Coaching managers<span class="bar"><i style="--v:85%"></i></span></li>
+        <li>Communication<span class="bar"><i style="--v:90%"></i></span></li>
+        <li>Analytical thinking<span class="bar"><i style="--v:80%"></i></span></li>
+      </ul>
+
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-globe"/></svg></span><h2>Languages</h2></div>
+      <ul class="bars">
+        <li><span>Bulgarian<small>Native</small></span><span class="bar"><i style="--v:100%"></i></span></li>
+        <li><span>English<small>Fluent</small></span><span class="bar"><i style="--v:88%"></i></span></li>
+        <li><span>Spanish<small>Intermediate</small></span><span class="bar"><i style="--v:55%"></i></span></li>
+      </ul>
+
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-masks"/></svg></span><h2>Beyond HR</h2></div>
+      <ul class="beyond">
+        <li><svg class="i"><use href="#i-masks"/></svg>Psycho&shy;drama</li>
+        <li><svg class="i"><use href="#i-heart"/></svg>Psycho&shy;therapy</li>
+        <li><svg class="i"><use href="#i-cycle"/></svg>Agile &amp; Scrum</li>
+        <li><svg class="i"><use href="#i-globe"/></svg>Languages</li>
+      </ul>
+
+      <div class="side-spacer"></div>
+      <blockquote class="quote"><span class="q" aria-hidden="true">&ldquo;</span><p>When a manager brings me a conflict, I first listen for what sits under the complaint. Then we decide together what to do.</p></blockquote>
+    </aside>
+
+    <main class="main" id="main">
+      <section class="block" aria-labelledby="profile-h">
+        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-user"/></svg></span><h2 id="profile-h">Profile</h2></div>
+        <p class="lead">Senior HR professional partnering with leaders and supporting employees in international technology companies: strategic and operational HR, organizational change, employee relations, performance and pay cycles, workforce planning, hiring and engagement, for teams of 50 to 300+ people in Bulgaria.</p>
+      </section>
+
+      <section class="block" aria-labelledby="exp-h">
+        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-briefcase"/></svg></span><h2 id="exp-h">Professional experience</h2></div>
+        <ol class="tl">
+          <li>
+            <span class="when">02.2026 – 08.2026</span>
+            <div><h3>HR Business Partner</h3><p class="org">Conga Ltd. · Software product development · Sofia</p>
+              <ul class="b"><li>Continued in the same role and scope after the business moved from PROS to Conga, supporting employees and stakeholders across the organization.</li></ul></div>
+          </li>
+          <li>
+            <span class="when">06.2022 – 02.2026</span>
+            <div><h3>HR Business Partner</h3><p class="org">PROS Ltd. · Software product development · Sofia</p>
+              <ul class="b">
+                <li>Partner to managers of 300+ employees across Product, Cloud, Services, Support and Marketing.</li>
+                <li>Employee relations, conflict escalations, performance and promotions; org change and budgets with US and EMEA leaders.</li>
+                <li>Annual compensation reviews, career development, onboarding and final-stage hiring. Reported to the VP of HR, EMEA / APAC.</li>
+              </ul></div>
+          </li>
+          <li>
+            <span class="when">10.2020 – 05.2022</span>
+            <div><h3>HR Generalist</h3><p class="org">Treasury Intelligence Solutions (TIS GmbH) · Fintech · Sofia</p>
+              <ul class="b">
+                <li>HR for 100+ employees: payroll, recruitment, onboarding, reviews, engagement surveys, budgets with global HR.</li>
+              </ul></div>
+          </li>
+          <li>
+            <span class="when">02.2018 – 09.2020</span>
+            <div><h3>Agile HR Generalist / HR Manager</h3><p class="org">QaiWare Ltd. · Fintech software development</p>
+              <ul class="b">
+                <li>HR for 50+ engineers inside Scrum teams; HR Manager (maternity cover) 2018–2020, reporting to leadership.</li>
+              </ul></div>
+          </li>
+          <li>
+            <span class="when">05.2014 – 01.2018</span>
+            <div><h3>Senior Recruitment Consultant</h3><p class="org">Talent Hunter Ltd. · IT and telecom recruitment · Sofia</p>
+              <ul class="b"><li>End-to-end IT hiring for clients in Bulgaria and abroad; mentored new consultants.</li></ul></div>
+          </li>
+          <li>
+            <span class="when">03.2012 – 03.2014</span>
+            <div><h3>Supervisor / Staff Responsible</h3><p class="org">Inditex Ltd. (Zara, Bershka) · Sofia</p>
+              <ul class="b"><li>Led a store team of 10–12: scheduling, training, hiring and feedback.</li></ul></div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block" aria-labelledby="edu-h">
+        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-cap"/></svg></span><h2 id="edu-h">Education</h2></div>
+        <ol class="tl">
+          <li><span class="when">2017</span><div><h3>Master's, Brand Management</h3><p class="org">New Bulgarian University, Sofia</p></div></li>
+          <li><span class="when">2014</span><div><h3>Bachelor's, Psychology</h3><p class="org">Social and Organizational Psychology · New Bulgarian University, Sofia</p></div></li>
+          <li><span class="when">2008 – 2014</span><div><h3>Psychodrama Therapist, assistant level</h3><p class="org">Chiron, Bulgaria · 800+ practice hours since 2008</p></div></li>
+        </ol>
+      </section>
+
+      <section class="block two" aria-label="HR systems and certificates">
+        <div>
+          <div class="main-h"><span class="dot"><svg class="i"><use href="#i-monitor"/></svg></span><h2>HR systems</h2></div>
+          <ul class="dots">
+            <li>Workday<span class="d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+            <li>Greenhouse<span class="d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+            <li>BambooHR<span class="d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+            <li>SmartRecruiters<span class="d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+            <li>Jira &amp; Confluence<span class="d"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
+            <li>Google Workspace<span class="d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+          </ul>
+        </div>
+        <div>
+          <div class="main-h"><span class="dot"><svg class="i"><use href="#i-award"/></svg></span><h2>Certificates</h2></div>
+          <ul class="certs">
+            <li><svg class="i"><use href="#i-check"/></svg><span><a href="assets/certs/professional-scrum-master-i.pdf">Professional Scrum Master I</a><small>Scrum.org · 05.2020</small></span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span>Agile Software Development with Scrum<small>SoftUni · 05.2020</small></span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span>IT for IT Recruiters<small>MNKnowledge · 06.2015</small></span></li>
+            <li><svg class="i"><use href="#i-check"/></svg><span>Assistant Psychotherapist<small>Kamino Center · since 03.2026</small></span></li>
+          </ul>
+        </div>
+      </section>
+      <p class="credit">Sofia skyline photograph: <a href="https://commons.wikimedia.org/wiki/File:Sofia_skyline_3.jpg" rel="noopener">Luca Volpi</a>, CC BY-SA 2.0, via Wikimedia Commons. © 2026 Velko Penev</p>
+    </main>
+  </div>
+</div>
+</body>
+</html>

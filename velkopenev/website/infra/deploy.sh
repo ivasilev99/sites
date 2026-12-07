@@ -13,7 +13,7 @@ DIST="$(tofu output -raw distribution_id)"
 URL="$(tofu output -raw url)"
 
 cd "$ROOT"
-node _build/build.mjs
+python3 _build/build.py
 
 # Only publish files that are tracked by git (or would be), minus build/infra tooling.
 STAGE="$(mktemp -d)"
