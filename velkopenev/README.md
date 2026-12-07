@@ -23,4 +23,3 @@ Build:
 Photos: Velko's portrait plus two CC0 (public domain) photos of Sofia from Wikimedia Commons, so no credit line is needed:
 "Sofia, Bulgaria (Unsplash BniZvM UKq8).jpg" (`sofia-skyline*.jpg`) and "Sofia - Cherni Vrah Boulevard at Filip Kutev Street.jpg" (`sofia-offices*.jpg`).
 
-CV links: every CV heading links to the matching site page; in the PDF the links point to https://d3cu563yeomo7d.cloudfront.net.
