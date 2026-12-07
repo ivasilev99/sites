@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Renders the site page (cv.html?pdf, scaled to one A4 page) to PDF with headless Chrome.
 #   public copy (no phone) -> assets/cv/Velko-Penev-CV.pdf (served by the site)
-#   full copy (with phone) -> $1, only when VELKO_PHONE is set:
+#   full copy with the phone number -> $1, only when VELKO_PHONE is set:
 #   VELKO_PHONE="+359 ..." _build/cv.sh "<full copy path>"
 # The phone number is never committed.
 set -euo pipefail

@@ -1,4 +1,6 @@
 .DS_Store
+# Private CV copy with the phone number (never commit)
+/Velko Penev CV.pdf
 *(with phone).pdf
 .cv-render.html
 

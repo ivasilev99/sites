@@ -17,6 +17,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script>if (/[?&]pdf\b/.test(location.search)) document.documentElement.classList.add('pdf')</script>
+<script>
+  // In the PDF every site link must open the live website.
+  if (document.documentElement.classList.contains('pdf')) addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('a[href]').forEach((a) => {
+      const h = a.getAttribute('href');
+      if (!/^(https?:|mailto:|tel:|#)/.test(h)) a.href = 'https://d3cu563yeomo7d.cloudfront.net/' + h;
+    });
+  });
+</script>
 <style>
   :root {
     --olive: #0f2536; --olive-2: #163349; --olive-line: rgba(255,255,255,.18);
@@ -133,6 +142,17 @@
   .certs a:hover { color: #9a7337; }
 
   .credit { font-size: .62rem; color: #8b8d85; margin-top: .2rem; }
+  .credit svg.i { font-size: .8rem; vertical-align: -.15em; color: var(--gold); }
+  .sec-link { color: inherit; text-decoration: none; display: inline-flex; align-items: center; gap: .35rem; transition: color .2s; }
+  .sec-link svg.i { font-size: .95em; color: var(--gold); transition: transform .2s; }
+  .sec-link:hover { color: var(--gold); }
+  .sec-link:hover svg.i { transform: translate(2px, -2px); }
+  .site-card { display: flex; align-items: center; gap: .75rem; margin-top: .85rem; padding: .7rem .85rem; border: 1.5px solid var(--gold); border-radius: .6rem; background: rgba(201,160,99,.12); color: #fff; text-decoration: none; transition: background-color .2s, transform .2s; }
+  .site-card:hover { background: rgba(201,160,99,.24); transform: translateY(-2px); }
+  .site-card__icon { width: 2.1rem; height: 2.1rem; flex: none; border-radius: 50%; background: var(--gold); color: #1f241f; display: grid; place-items: center; font-size: 1.15rem; }
+  .site-card b { display: block; font-size: .86rem; font-weight: 600; letter-spacing: .02em; }
+  .site-card small { display: block; font-size: .7rem; color: rgba(255,255,255,.7); margin-top: .1rem; }
+  .site-card__arrow { margin-left: auto; font-size: 1.2rem; color: var(--gold); }
   .credit a { text-decoration: underline; text-underline-offset: 2px; }
   .screen-only { }
   .pdf .screen-only { display: none !important; }
@@ -193,6 +213,7 @@
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21.5 16.6v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 3.8 2 2 0 0 1 3.6 1.6h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.5 9.5a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2.1z"/></symbol>
   <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19.5 10c0 5.5-7.5 11.5-7.5 11.5S4.5 15.5 4.5 10a7.5 7.5 0 0 1 15 0z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 16 8M9.5 8H16v6.5"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13.5a4.8 4.8 0 0 0 7.2.5l3-3a4.8 4.8 0 0 0-6.8-6.8l-1.7 1.7"/><path d="M14 10.5a4.8 4.8 0 0 0-7.2-.5l-3 3a4.8 4.8 0 0 0 6.8 6.8l1.7-1.7"/></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z"/></symbol>
   <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.6"/><path d="M2.5 20.5c0-3.8 2.9-6 6.5-6s6.5 2.2 6.5 6"/><path d="M15.5 4.6a3.6 3.6 0 0 1 0 6.8M21.5 20.5c0-3-1.7-5-4.2-5.7"/></symbol>
@@ -212,7 +233,7 @@
 <div class="page">
   <header class="hero">
     <div class="hero__portrait"><img src="assets/img/velko.jpg" width="800" height="800" alt="Portrait of Velko Penev smiling, in a dark leather jacket"></div>
-    <div class="hero__city"><img src="assets/img/sofia-skyline.jpg" srcset="assets/img/sofia-skyline-900.jpg 900w, assets/img/sofia-skyline.jpg 1600w" sizes="(max-width: 860px) 1px, 400px" width="1600" height="1200" alt="Sofia at sunset, seen over the boulevards towards Vitosha"></div>
+    <div class="hero__city"><img src="assets/img/sofia-skyline.jpg" srcset="assets/img/sofia-skyline-900.jpg 900w, assets/img/sofia-skyline.jpg 1600w" sizes="(max-width: 860px) 1px, 400px" width="1600" height="1200" alt="Aerial view of central Sofia"></div>
     <svg class="hero__lines hero__lines--l" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="99.5" y1="0" x2="74.4" y2="100"/></svg>
     <svg class="hero__lines hero__lines--r" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="47.9" y1="-2" x2="21.9" y2="62.5"/></svg>
 
@@ -237,19 +258,19 @@
 
   <div class="cols">
     <aside class="side" aria-label="Contact and skills">
-      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-user"/></svg></span><h2>Contact</h2></div>
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-user"/></svg></span><h2><a class="sec-link" href="contact.html">Contact<svg class="i"><use href="#i-out"/></svg></a></h2></div>
       <ul class="contact">
         <li class="only-full" hidden><svg class="i"><use href="#i-phone"/></svg>{{PHONE}}</li>
         <li><svg class="i"><use href="#i-mail"/></svg><a href="mailto:velko_penev@abv.bg">velko_penev@abv.bg</a></li>
         <li><svg class="i"><use href="#i-pin"/></svg>Sofia, Bulgaria</li>
         <li><svg class="i"><use href="#i-link"/></svg><a href="https://www.linkedin.com/in/velko-penev-b3218897/" rel="noopener">linkedin.com/in/velko-penev</a></li>
-        <li><svg class="i"><use href="#i-globe"/></svg><a href="https://d3cu563yeomo7d.cloudfront.net" rel="noopener">Velko Penev website</a></li>
       </ul>
+      <a class="site-card" href="index.html"><span class="site-card__icon"><svg class="i"><use href="#i-globe"/></svg></span><span><b>Velko Penev website</b><small>Full story, career and certificates</small></span><svg class="i site-card__arrow"><use href="#i-out"/></svg></a>
 
-      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-heart"/></svg></span><h2>About me</h2></div>
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-heart"/></svg></span><h2><a class="sec-link" href="about.html#story-title">About me<svg class="i"><use href="#i-out"/></svg></a></h2></div>
       <p>Psychologist by training, psychodrama practitioner since 2008 and, since March 2026, assistant psychotherapist at Kamino Center. In HR that means I listen first, then help managers and people find a way forward together.</p>
 
-      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-star"/></svg></span><h2>Areas of expertise</h2></div>
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-star"/></svg></span><h2><a class="sec-link" href="experience.html#exp-title">Areas of expertise<svg class="i"><use href="#i-out"/></svg></a></h2></div>
       <ul class="checks">
         <li><svg class="i"><use href="#i-check"/></svg>HR business partnering</li>
         <li><svg class="i"><use href="#i-check"/></svg>Organizational change</li>
@@ -260,7 +281,7 @@
         <li><svg class="i"><use href="#i-check"/></svg>Employee engagement &amp; HRIS</li>
       </ul>
 
-      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-users"/></svg></span><h2>Soft skills</h2></div>
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-users"/></svg></span><h2><a class="sec-link" href="approach.html#pr-title">Soft skills<svg class="i"><use href="#i-out"/></svg></a></h2></div>
       <ul class="bars">
         <li>Active listening<span class="bar"><i style="--v:95%"></i></span></li>
         <li>Conflict resolution<span class="bar"><i style="--v:90%"></i></span></li>
@@ -269,14 +290,14 @@
         <li>Analytical thinking<span class="bar"><i style="--v:80%"></i></span></li>
       </ul>
 
-      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-globe"/></svg></span><h2>Languages</h2></div>
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-globe"/></svg></span><h2><a class="sec-link" href="about.html#lang-title">Languages<svg class="i"><use href="#i-out"/></svg></a></h2></div>
       <ul class="bars">
         <li><span>Bulgarian<small>Native</small></span><span class="bar"><i style="--v:100%"></i></span></li>
         <li><span>English<small>Fluent</small></span><span class="bar"><i style="--v:88%"></i></span></li>
         <li><span>Spanish<small>Intermediate</small></span><span class="bar"><i style="--v:55%"></i></span></li>
       </ul>
 
-      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-masks"/></svg></span><h2>Beyond HR</h2></div>
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-masks"/></svg></span><h2><a class="sec-link" href="about.html#beyond-title">Beyond HR<svg class="i"><use href="#i-out"/></svg></a></h2></div>
       <ul class="beyond">
         <li><svg class="i"><use href="#i-masks"/></svg>Psycho&shy;drama</li>
         <li><svg class="i"><use href="#i-heart"/></svg>Psycho&shy;therapy</li>
@@ -290,12 +311,12 @@
 
     <main class="main" id="main">
       <section class="block" aria-labelledby="profile-h">
-        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-user"/></svg></span><h2 id="profile-h">Profile</h2></div>
+        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-user"/></svg></span><h2 id="profile-h"><a class="sec-link" href="about.html">Profile<svg class="i"><use href="#i-out"/></svg></a></h2></div>
         <p class="lead">Senior HR professional partnering with leaders and supporting employees in international technology companies: strategic and operational HR, organizational change, employee relations, performance and pay cycles, workforce planning, hiring and engagement, for teams of 50 to 300+ people in Bulgaria.</p>
       </section>
 
       <section class="block" aria-labelledby="exp-h">
-        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-briefcase"/></svg></span><h2 id="exp-h">Professional experience</h2></div>
+        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-briefcase"/></svg></span><h2 id="exp-h"><a class="sec-link" href="experience.html#career-title">Professional experience<svg class="i"><use href="#i-out"/></svg></a></h2></div>
         <ol class="tl">
           <li>
             <span class="when">02.2026 – 08.2026</span>
@@ -339,7 +360,7 @@
       </section>
 
       <section class="block" aria-labelledby="edu-h">
-        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-cap"/></svg></span><h2 id="edu-h">Education</h2></div>
+        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-cap"/></svg></span><h2 id="edu-h"><a class="sec-link" href="about.html#edu-title">Education<svg class="i"><use href="#i-out"/></svg></a></h2></div>
         <ol class="tl">
           <li><span class="when">2017</span><div><h3>Master's, Brand Management</h3><p class="org">New Bulgarian University, Sofia</p></div></li>
           <li><span class="when">2014</span><div><h3>Bachelor's, Psychology</h3><p class="org">Social and Organizational Psychology · New Bulgarian University, Sofia</p></div></li>
@@ -349,7 +370,7 @@
 
       <section class="block two" aria-label="HR systems and certificates">
         <div>
-          <div class="main-h"><span class="dot"><svg class="i"><use href="#i-monitor"/></svg></span><h2>HR systems</h2></div>
+          <div class="main-h"><span class="dot"><svg class="i"><use href="#i-monitor"/></svg></span><h2><a class="sec-link" href="experience.html#sys-title">HR systems<svg class="i"><use href="#i-out"/></svg></a></h2></div>
           <ul class="dots">
             <li>Workday<span class="d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
             <li>Greenhouse<span class="d"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
@@ -360,7 +381,7 @@
           </ul>
         </div>
         <div>
-          <div class="main-h"><span class="dot"><svg class="i"><use href="#i-award"/></svg></span><h2>Certificates</h2></div>
+          <div class="main-h"><span class="dot"><svg class="i"><use href="#i-award"/></svg></span><h2><a class="sec-link" href="about.html#cert-title">Certificates<svg class="i"><use href="#i-out"/></svg></a></h2></div>
           <ul class="certs">
             <li><svg class="i"><use href="#i-check"/></svg><span><a href="assets/certs/professional-scrum-master-i.pdf">Professional Scrum Master I</a><small>Scrum.org · 05.2020</small></span></li>
             <li><svg class="i"><use href="#i-check"/></svg><span>Agile Software Development with Scrum<small>SoftUni · 05.2020</small></span></li>
@@ -369,7 +390,7 @@
           </ul>
         </div>
       </section>
-      <p class="credit">Sofia skyline photograph: <a href="https://commons.wikimedia.org/wiki/File:Sofia_skyline_3.jpg" rel="noopener">Luca Volpi</a>, CC BY-SA 2.0, via Wikimedia Commons. © 2026 Velko Penev</p>
+      <p class="credit">Every heading with <svg class="i"><use href="#i-out"/></svg> opens the matching page on <a href="index.html">my website</a>. &copy; 2026 Velko Penev</p>
     </main>
   </div>
 </div>

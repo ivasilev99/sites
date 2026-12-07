@@ -112,7 +112,6 @@ FOOT = """</main>
     </div>
     <div class="footer__bottom">
       <span>&copy; <span data-year>2026</span> Velko Penev</span>
-      <span>Photos: <a href="https://commons.wikimedia.org/wiki/File:Sofia_skyline_3.jpg" rel="noopener">Sofia skyline</a> by Luca Volpi, CC BY-SA 2.0 &middot; <a href="https://commons.wikimedia.org/wiki/File:BPS_B05.jpg" rel="noopener">Business Park Sofia</a> by TerraKatya, CC BY-SA 4.0</span>
     </div>
   </div>
 </footer>
