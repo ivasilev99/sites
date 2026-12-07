@@ -140,9 +140,12 @@
   .certs small { display: block; color: var(--gold-soft); font-size: .76rem; font-weight: 400; }
   .certs a { border-bottom: 1px solid rgba(201,160,99,.8); transition: color .15s; }
   .certs a:hover { color: var(--gold); }
-  .sedu li { padding: .15rem 0 .15rem .65rem; border-left: 2px solid var(--gold); margin-bottom: .4rem; font-size: .86rem; font-weight: 600; line-height: 1.3; color: #fff; }
-  .sedu .when { color: var(--gold); margin-right: .35rem; }
-  .sedu small { display: block; color: var(--side-muted); font-size: .76rem; font-weight: 400; }
+  .edu { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
+  .edu::before { display: none; }
+  .edu > li { display: block; padding: .1rem 0 0 .8rem; border-left: 2px solid var(--gold); }
+  .edu > li::before { display: none; }
+  .edu .when { display: block; font-weight: 600; color: #9a7337; }
+  .edu h3 { font-size: .92rem; }
   .langs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
   .langs li { border: 1px solid var(--olive-line); border-radius: .4rem; padding: .35rem .55rem; font-size: .86rem; line-height: 1.3; }
   .langs b { display: block; font-weight: 600; }
@@ -165,7 +168,11 @@
   html.pdf .page { margin: 0; width: 75rem; height: 106.07rem; box-shadow: none; display: flex; flex-direction: column; }
   html.pdf .cols { flex: 1; min-height: 0; }
   html.pdf .hero { height: 27.6rem; flex: none; }
-  html.pdf .side-h { margin: .85rem 0 .5rem; }
+  html.pdf aside > * { zoom: 1.12; }
+  html.pdf .langs { gap: .35rem; }
+  html.pdf .langs li { padding: .3rem .4rem; min-width: 0; }
+  html.pdf .langs small { font-size: .72rem; }
+  html.pdf .side-h { margin: 1.75rem 0 .7rem; }
   html.pdf .side-h:first-child { margin-top: 0; }
   @media print { html:not(.pdf) .screen-only { display: none; } html:not(.pdf) .page { margin: 0; box-shadow: none; } }
 
@@ -196,7 +203,7 @@
     html:not(.pdf) .quote { padding: 1.25rem 1.5rem; }
     html:not(.pdf) .two { grid-template-columns: 1fr; gap: 1.5rem; }
     html:not(.pdf) .two > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 1.5rem; }
-    html:not(.pdf) .certs { grid-template-columns: 1fr; }
+    html:not(.pdf) .certs, html:not(.pdf) .edu { grid-template-columns: 1fr; }
   }
   @media (max-width: 480px) {
     html:not(.pdf) .traits { grid-template-columns: 1fr; }
@@ -292,13 +299,6 @@
         <li>Analytical thinking<span class="bar"><i style="--v:80%"></i></span></li>
       </ul>
 
-      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-cap"/></svg></span><h2>Education</h2></div>
-      <ul class="sedu">
-        <li><span class="when">2017</span>Master's, Brand Management<small>New Bulgarian University, Sofia</small></li>
-        <li><span class="when">2014</span>Bachelor's, Psychology<small>Social and Organizational Psychology · New Bulgarian University</small></li>
-        <li><span class="when">2008 – 2014</span>Psychodrama Therapist, assistant level<small>Chiron, Bulgaria · 800+ practice hours since 2008</small></li>
-      </ul>
-
       <div class="side-h"><span class="ring"><svg class="i"><use href="#i-globe"/></svg></span><h2>Languages</h2></div>
       <ul class="langs">
         <li><b>Bulgarian</b><small>Native</small></li>
@@ -327,11 +327,6 @@
     </aside>
 
     <main class="main" id="main">
-      <section class="block" aria-labelledby="profile-h">
-        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-user"/></svg></span><h2 id="profile-h">Profile</h2></div>
-        <p class="lead">Senior HR professional partnering with leaders and supporting employees in international technology companies: strategic and operational HR, organizational change, employee relations, performance and pay cycles, workforce planning, hiring and engagement, for teams of 50 to 300+ people in Bulgaria.</p>
-      </section>
-
       <section class="block" aria-labelledby="exp-h">
         <div class="main-h"><span class="dot"><svg class="i"><use href="#i-briefcase"/></svg></span><h2 id="exp-h">Professional experience</h2></div>
         <ol class="tl">
@@ -373,6 +368,15 @@
             <div><h3>Supervisor / Staff Responsible</h3><p class="org">Inditex Ltd. (Zara, Bershka) · Sofia</p>
               <ul class="b"><li>Led a store team of 10–12: scheduling, training, hiring and feedback.</li></ul></div>
           </li>
+        </ol>
+      </section>
+
+      <section class="block" aria-labelledby="edu-h">
+        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-cap"/></svg></span><h2 id="edu-h">Education</h2></div>
+        <ol class="tl edu">
+          <li><span class="when">2017</span><div><h3>Master's, Brand Management</h3><p class="org">New Bulgarian University, Sofia</p></div></li>
+          <li><span class="when">2014</span><div><h3>Bachelor's, Psychology</h3><p class="org">Social and Organizational Psychology · New Bulgarian University, Sofia</p></div></li>
+          <li><span class="when">2008 – 2014</span><div><h3>Psychodrama Therapist, assistant level</h3><p class="org">Chiron, Bulgaria · 800+ practice hours since 2008</p></div></li>
         </ol>
       </section>
 
