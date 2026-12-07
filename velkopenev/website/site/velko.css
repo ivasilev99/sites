@@ -1,0 +1,9 @@
+/* Velko-specific additions on top of the shared site.css */
+.sum .trade { display: block; margin-top: 4px; font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
+span.tag { padding: 0 14px; height: 32px; }
+.prose .facts { margin-top: 24px; }
+.cert-name small { display: block; margin: 3px 0 0; }
+.expertise li { transition: border-color .2s var(--ease), transform .25s var(--ease); }
+.expertise li:hover { border-color: var(--accent-line); transform: translateY(-2px); }
+@media (min-width: 861px) and (max-width: 1100px) { .off-grid.expertise { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .expertise li:hover { transform: none; } }
