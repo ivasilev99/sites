@@ -101,46 +101,42 @@
   .bars small { color: var(--side-muted); font-size: .78rem; margin-left: .35rem; }
 
   .beyond { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; text-align: center; }
-  .beyond svg.i { font-size: 2rem; stroke-width: 1.4; margin: 0 auto .35rem; display: block; }
+  .beyond svg.i { font-size: 1.7rem; stroke-width: 1.4; margin: 0 auto .35rem; display: block; }
   .beyond li { font-size: .78rem; line-height: 1.3; color: var(--side-ink); }
 
   .quote { margin: 0; background: var(--gold-soft); border-radius: .4rem; color: #2d3029; padding: 1rem 1.6rem 1.05rem; display: flex; gap: .9rem; align-items: flex-start; }
   .quote .q { font-family: Georgia, serif; font-size: 3.4rem; line-height: .8; color: var(--olive); font-weight: 700; }
-  .quote p { font-size: .86rem; line-height: 1.55; font-style: italic; color: #2d3029; }
+  .quote p { font-size: .94rem; line-height: 1.55; font-style: italic; color: #2d3029; }
   .side-spacer { height: 1.2rem; flex: none; }
 
   .main-h { display: flex; align-items: center; gap: .9rem; margin-bottom: .7rem; }
   .main-h .dot { width: 2.3rem; height: 2.3rem; border-radius: 50%; background: var(--olive); color: #fff; display: grid; place-items: center; font-size: 1.2rem; flex: none; }
-  .main-h h2 { font-size: 1.02rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; position: relative; padding-bottom: .35rem; }
+  .main-h h2 { font-size: 1.1rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; position: relative; padding-bottom: .35rem; }
   .main-h h2::after { content: ""; position: absolute; left: 0; bottom: 0; width: 1.6rem; height: 2px; background: var(--gold); }
-  .block { padding-bottom: .8rem; margin-bottom: .8rem; border-bottom: 1px solid var(--line); }
+  .block { padding-bottom: 1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--line); }
   .block:last-of-type { border-bottom: 0; }
-  .main p.lead { font-size: .9rem; line-height: 1.5; color: #3a3d38; }
+  .main p.lead { font-size: .96rem; line-height: 1.55; color: #3a3d38; }
 
   .tl { position: relative; }
-  .tl::before { content: ""; position: absolute; left: 7.95rem; top: .5rem; bottom: .6rem; width: 2px; background: var(--gold); opacity: .75; }
-  .tl > li { display: grid; grid-template-columns: 7rem 1fr; column-gap: 2rem; position: relative; padding-bottom: .6rem; }
+  .tl::before { content: ""; position: absolute; left: 8.55rem; top: .5rem; bottom: .6rem; width: 2px; background: var(--gold); opacity: .75; }
+  .tl > li { display: grid; grid-template-columns: 7.6rem 1fr; column-gap: 2rem; position: relative; padding-bottom: .75rem; }
   .tl > li:last-child { padding-bottom: 0; }
-  .tl > li::before { content: ""; position: absolute; left: 7.62rem; top: .3rem; width: .7rem; height: .7rem; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px var(--paper); }
-  .tl .when { font-size: .8rem; color: var(--muted); padding-top: .05rem; white-space: nowrap; }
-  .tl h3 { font-size: .9rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.3; }
-  .tl .org { font-size: .8rem; color: var(--muted); margin-top: 0; }
+  .tl > li::before { content: ""; position: absolute; left: 8.22rem; top: .3rem; width: .7rem; height: .7rem; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px var(--paper); }
+  .tl .when { font-size: .88rem; color: var(--muted); padding-top: .05rem; white-space: nowrap; }
+  .tl h3 { font-size: 1.02rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.3; }
+  .tl .org { font-size: .9rem; color: var(--muted); margin-top: 0; }
   .tl ul.b { margin-top: .15rem; }
-  .tl ul.b li { position: relative; padding-left: .95rem; font-size: .83rem; line-height: 1.38; color: #3a3d38; }
+  .tl ul.b li { position: relative; padding-left: .95rem; font-size: .97rem; line-height: 1.42; color: #3a3d38; }
   .tl ul.b li::before { content: ""; position: absolute; left: .2rem; top: .58rem; width: .28rem; height: .28rem; border-radius: 50%; background: #6d7266; }
 
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
   .two > div + div { border-left: 1px solid var(--line); padding-left: 2rem; }
   .pills { display: flex; flex-wrap: wrap; gap: .35rem; }
-  .pills li { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; padding: .2rem .5rem .2rem .6rem; border: 1px solid var(--olive-line); border-radius: 999px; background: var(--olive-2); font-size: .82rem; line-height: 1.3; }
-  .pills .d { display: inline-flex; gap: .16rem; }
-  .pills .d i { width: .4rem; height: .4rem; border-radius: 50%; background: rgba(255,255,255,.22); }
-  .pills .d i.on { background: var(--gold); }
-  .main-h .dot--gold { background: var(--gold); color: var(--olive); }
-  .certs { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem; }
-  .certs li { display: flex; gap: .7rem; align-items: center; background: var(--olive); color: #fff; border-left: 3px solid var(--gold); border-radius: .4rem; padding: .55rem .8rem; font-size: .88rem; font-weight: 600; line-height: 1.3; }
-  .certs svg.i { font-size: 1.5rem; color: var(--gold); stroke-width: 1.5; }
-  .certs small { display: block; color: var(--gold-soft); font-size: .8rem; font-weight: 400; margin-top: .1rem; }
+  .pills li { display: inline-flex; align-items: center; white-space: nowrap; padding: .2rem .65rem; border: 1px solid var(--olive-line); border-radius: 999px; background: var(--olive-2); font-size: .82rem; line-height: 1.3; }
+  .side-h .ring--gold { background: var(--gold); border-color: var(--gold); color: var(--olive); }
+  .certs li { display: flex; gap: .6rem; align-items: flex-start; padding: .22rem 0 .22rem .6rem; border-left: 2px solid var(--gold); margin-bottom: .2rem; font-size: .84rem; font-weight: 600; line-height: 1.3; color: #fff; }
+  .certs svg.i { font-size: 1.05rem; color: var(--gold); margin-top: .08rem; }
+  .certs small { display: block; color: var(--side-muted); font-size: .76rem; font-weight: 400; }
   .certs a { border-bottom: 1px solid rgba(201,160,99,.8); transition: color .15s; }
   .certs a:hover { color: var(--gold); }
   .edu { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
@@ -148,6 +144,7 @@
   .edu > li { display: block; padding: .1rem 0 0 .8rem; border-left: 2px solid var(--gold); }
   .edu > li::before { display: none; }
   .edu .when { display: block; font-weight: 600; color: #9a7337; }
+  .edu h3 { font-size: .92rem; }
   .langs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
   .langs li { border: 1px solid var(--olive-line); border-radius: .4rem; padding: .35rem .55rem; font-size: .86rem; line-height: 1.3; }
   .langs b { display: block; font-weight: 600; }
@@ -201,7 +198,7 @@
     html:not(.pdf) .quote { padding: 1.25rem 1.5rem; }
     html:not(.pdf) .two { grid-template-columns: 1fr; gap: 1.5rem; }
     html:not(.pdf) .two > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 1.5rem; }
-    html:not(.pdf) .certs, html:not(.pdf) .edu { grid-template-columns: 1fr; }
+    html:not(.pdf) .edu { grid-template-columns: 1fr; }
   }
   @media (max-width: 480px) {
     html:not(.pdf) .traits { grid-template-columns: 1fr; }
@@ -277,9 +274,6 @@
         <li class="web"><svg class="i"><use href="#i-globe"/></svg><a href="index.html">Velko Penev website<svg class="i web__arrow"><use href="#i-out"/></svg></a></li>
       </ul>
 
-      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-heart"/></svg></span><h2>About me</h2></div>
-      <p>Psychologist by training, psychodrama practitioner since 2008 and, since March 2026, assistant psychotherapist at Kamino Center. In HR that means I listen first, then help managers and people find a way forward together.</p>
-
       <div class="side-h"><span class="ring"><svg class="i"><use href="#i-star"/></svg></span><h2>Areas of expertise</h2></div>
       <ul class="checks">
         <li><svg class="i"><use href="#i-check"/></svg>HR business partnering</li>
@@ -309,13 +303,21 @@
 
       <div class="side-h"><span class="ring"><svg class="i"><use href="#i-monitor"/></svg></span><h2>HR systems</h2></div>
       <ul class="pills">
-            <li>Workday<span class="d" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
-            <li>Greenhouse<span class="d" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
-            <li>BambooHR<span class="d" aria-label="5 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
-            <li>SmartRecruiters<span class="d" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
-            <li>Jira &amp; Confluence<span class="d" aria-label="3 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
-            <li>Google Workspace<span class="d" aria-label="4 of 5"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+            <li>Workday</li>
+            <li>Greenhouse</li>
+            <li>BambooHR</li>
+            <li>SmartRecruiters</li>
+            <li>Jira &amp; Confluence</li>
+            <li>Google Workspace</li>
         </ul>
+
+      <div class="side-h"><span class="ring ring--gold"><svg class="i"><use href="#i-award"/></svg></span><h2>Certificates</h2></div>
+      <ul class="certs">
+            <li><svg class="i"><use href="#i-award"/></svg><span><a href="assets/certs/professional-scrum-master-i.pdf">Professional Scrum Master I</a><small>Scrum.org · 05.2020</small></span></li>
+            <li><svg class="i"><use href="#i-award"/></svg><span>Agile Software Development with Scrum<small>SoftUni · 05.2020</small></span></li>
+            <li><svg class="i"><use href="#i-award"/></svg><span>IT for IT Recruiters<small>MNKnowledge · 06.2015</small></span></li>
+            <li><svg class="i"><use href="#i-award"/></svg><span>Assistant Psychotherapist<small>Kamino Center · since 03.2026</small></span></li>
+          </ul>
 
       <div class="side-h"><span class="ring"><svg class="i"><use href="#i-masks"/></svg></span><h2>Beyond HR</h2></div>
       <ul class="beyond">
@@ -386,15 +388,6 @@
         </ol>
       </section>
 
-      <section class="block certs-block" aria-labelledby="cert-h">
-        <div class="main-h"><span class="dot dot--gold"><svg class="i"><use href="#i-award"/></svg></span><h2 id="cert-h">Certificates</h2></div>
-        <ul class="certs">
-            <li><svg class="i"><use href="#i-award"/></svg><span><a href="assets/certs/professional-scrum-master-i.pdf">Professional Scrum Master I</a><small>Scrum.org · 05.2020</small></span></li>
-            <li><svg class="i"><use href="#i-award"/></svg><span>Agile Software Development with Scrum<small>SoftUni · 05.2020</small></span></li>
-            <li><svg class="i"><use href="#i-award"/></svg><span>IT for IT Recruiters<small>MNKnowledge · 06.2015</small></span></li>
-            <li><svg class="i"><use href="#i-award"/></svg><span>Assistant Psychotherapist<small>Kamino Center · since 03.2026</small></span></li>
-          </ul>
-      </section>
       <blockquote class="quote"><span class="q" aria-hidden="true">&ldquo;</span><p>When a manager brings me a conflict, I first listen for what sits under the complaint. Then we decide together what to do.</p></blockquote>
       <p class="credit">&copy; 2026 Velko Penev</p>
     </main>
