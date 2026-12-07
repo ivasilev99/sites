@@ -125,8 +125,9 @@ for src in sorted(PAGES.glob("*.html")):
     raw = src.read_text()
     meta_txt, body = raw.split("\n---\n", 1)
     meta = dict(l.split(": ", 1) for l in meta_txt.strip().splitlines())
+    current = ' aria-current="page"'
     links = "\n".join(
-        f'        <li><a href="{h}"{" aria-current=\"page\"" if h == src.name else ""}>{n}</a></li>' for h, n in NAV)
+        f'        <li><a href="{h}"{current if h == src.name else ""}>{n}</a></li>' for h, n in NAV)
     out = HEAD.format(title=html.escape(meta["title"]), desc=html.escape(meta["desc"]), sprite=SPRITE, links=links)
     (WEB / src.name).write_text(out + body.strip("\n") + "\n" + FOOT)
     print("built", src.name)
