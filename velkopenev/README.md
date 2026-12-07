@@ -20,6 +20,6 @@ Build:
 - Static files only. Hosting is S3 + CloudFront in eu-central-1 (OpenTofu in `website/infra/`):
   `tofu apply` once in `website/infra/`, then `./website/infra/deploy.sh` from this folder. See `website/infra/README.md`.
 
-Photos: Velko's portrait plus two CC0 (public domain) photos of Sofia from Wikimedia Commons, so no credit line is needed:
-"Sofia, Bulgaria (Unsplash BniZvM UKq8).jpg" (`sofia-skyline*.jpg`) and "Sofia - Cherni Vrah Boulevard at Filip Kutev Street.jpg" (`sofia-offices*.jpg`).
+Photos: Velko's portrait plus two CC0 (public domain) photos from Wikimedia Commons, so no credit line is needed:
+"Panorama of Sofia 5.jpg" (`sofia-skyline*.jpg`) and "Geometric office (Unsplash).jpg" (`sofia-offices*.jpg`).
 
