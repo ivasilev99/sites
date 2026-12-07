@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Renders the site page (cv.html?pdf, two A4 pages) to PDF with headless Chrome.
+# Renders the site page (cv.html?pdf, scaled to one A4 page) to PDF with headless Chrome.
 #   public copy (no phone) -> assets/cv/Velko-Penev-CV.pdf (served by the site)
 #   full copy with the phone number -> $1, only when VELKO_PHONE is set:
 #   VELKO_PHONE="+359 ..." _build/cv.sh "<full copy path>"
