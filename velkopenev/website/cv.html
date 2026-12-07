@@ -100,13 +100,13 @@
   .bar i { display: block; height: 100%; width: var(--v); background: linear-gradient(90deg, #b88d52, var(--gold)); border-radius: 1rem; }
   .bars small { color: var(--side-muted); font-size: .78rem; margin-left: .35rem; }
 
-  .beyond { display: grid; grid-template-columns: repeat(4, 1fr); gap: .5rem; text-align: center; }
+  .beyond { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; text-align: center; }
   .beyond svg.i { font-size: 1.7rem; stroke-width: 1.4; margin: 0 auto .35rem; display: block; }
   .beyond li { font-size: .78rem; line-height: 1.3; color: var(--side-ink); }
 
-  .quote { margin: 0; background: var(--gold-soft); border-radius: .4rem; color: #2d3029; padding: 1rem 1.6rem 1.05rem; display: flex; gap: .9rem; align-items: flex-start; }
-  .quote .q { font-family: Georgia, serif; font-size: 3.4rem; line-height: .8; color: var(--olive); font-weight: 700; }
-  .quote p { font-size: .94rem; line-height: 1.55; font-style: italic; color: #2d3029; }
+  .quote { margin: 0; background: var(--gold-soft); border-radius: .4rem; color: #2d3029; padding: .45rem 1.1rem; display: flex; gap: .6rem; align-items: center; }
+  .quote .q { font-family: Georgia, serif; font-size: 2rem; line-height: .7; padding-top: .35rem; color: var(--olive); font-weight: 700; }
+  .quote p { font-size: .95rem; line-height: 1.35; font-style: italic; color: #2d3029; }
   .side-spacer { height: 1.2rem; flex: none; }
 
   .main-h { display: flex; align-items: center; gap: .9rem; margin-bottom: .7rem; }
@@ -122,12 +122,12 @@
   .tl > li { display: grid; grid-template-columns: 7.6rem 1fr; column-gap: 2rem; position: relative; padding-bottom: .75rem; }
   .tl > li:last-child { padding-bottom: 0; }
   .tl > li::before { content: ""; position: absolute; left: 8.22rem; top: .3rem; width: .7rem; height: .7rem; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 3px var(--paper); }
-  .tl .when { font-size: .88rem; color: var(--muted); padding-top: .05rem; white-space: nowrap; }
-  .tl h3 { font-size: 1.02rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.3; }
-  .tl .org { font-size: .9rem; color: var(--muted); margin-top: 0; }
+  .tl .when { font-size: .85rem; color: var(--muted); padding-top: .05rem; white-space: nowrap; }
+  .tl h3 { font-size: 1.08rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; line-height: 1.3; }
+  .tl .org { font-size: .95rem; line-height: 1.3; color: var(--muted); margin-top: 0; }
   .tl ul.b { margin-top: .15rem; }
-  .tl ul.b li { position: relative; padding-left: .95rem; font-size: .97rem; line-height: 1.42; color: #3a3d38; }
-  .tl ul.b li::before { content: ""; position: absolute; left: .2rem; top: .58rem; width: .28rem; height: .28rem; border-radius: 50%; background: #6d7266; }
+  .tl ul.b li { position: relative; padding-left: .95rem; font-size: 1.08rem; line-height: 1.3; color: #3a3d38; }
+  .tl ul.b li::before { content: ""; position: absolute; left: .2rem; top: .56rem; width: .28rem; height: .28rem; border-radius: 50%; background: #6d7266; }
 
   .two { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
   .two > div + div { border-left: 1px solid var(--line); padding-left: 2rem; }
@@ -135,9 +135,9 @@
   .pills li { display: inline-flex; align-items: center; white-space: nowrap; padding: .2rem .65rem; border: 1px solid var(--olive-line); border-radius: 999px; background: var(--olive-2); font-size: .82rem; line-height: 1.3; }
   .main-h .dot--gold { background: var(--gold); color: var(--olive); }
   .certs { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem .6rem; }
-  .certs li { display: flex; gap: .55rem; align-items: center; background: var(--olive); color: #fff; border-left: 3px solid var(--gold); border-radius: .35rem; padding: .32rem .7rem; font-size: .86rem; font-weight: 600; line-height: 1.25; }
+  .certs li { display: flex; gap: .55rem; align-items: center; background: var(--olive); color: #fff; border-left: 3px solid var(--gold); border-radius: .35rem; padding: .32rem .7rem; font-size: .92rem; font-weight: 600; line-height: 1.25; }
   .certs svg.i { font-size: 1.15rem; color: var(--gold); flex: none; }
-  .certs small { display: block; color: var(--gold-soft); font-size: .76rem; font-weight: 400; }
+  .certs small { display: block; color: var(--gold-soft); font-size: .82rem; font-weight: 400; }
   .certs a { border-bottom: 1px solid rgba(201,160,99,.8); transition: color .15s; }
   .certs a:hover { color: var(--gold); }
   .edu { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
@@ -145,7 +145,7 @@
   .edu > li { display: block; padding: .1rem 0 0 .8rem; border-left: 2px solid var(--gold); }
   .edu > li::before { display: none; }
   .edu .when { display: block; font-weight: 600; color: #9a7337; }
-  .edu h3 { font-size: .92rem; }
+  .edu h3 { font-size: .98rem; line-height: 1.25; }
   .langs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
   .langs li { border: 1px solid var(--olive-line); border-radius: .4rem; padding: .35rem .55rem; font-size: .86rem; line-height: 1.3; }
   .langs b { display: block; font-weight: 600; }
@@ -170,8 +170,8 @@
   html.pdf .hero { height: 27.6rem; flex: none; }
   html.pdf aside > * { zoom: 1.12; }
   html.pdf .langs { gap: .35rem; }
-  html.pdf .langs li { padding: .3rem .4rem; min-width: 0; }
-  html.pdf .langs small { font-size: .72rem; }
+  html.pdf .langs li { padding: .3rem .35rem; min-width: 0; }
+  html.pdf .langs small { font-size: .68rem; }
   html.pdf .side-h { margin: 1.75rem 0 .7rem; }
   html.pdf .side-h:first-child { margin-top: 0; }
   @media print { html:not(.pdf) .screen-only { display: none; } html:not(.pdf) .page { margin: 0; box-shadow: none; } }
@@ -321,7 +321,6 @@
         <li><svg class="i"><use href="#i-masks"/></svg>Psycho&shy;drama</li>
         <li><svg class="i"><use href="#i-heart"/></svg>Psycho&shy;therapy</li>
         <li><svg class="i"><use href="#i-cycle"/></svg>Agile &amp; Scrum</li>
-        <li><svg class="i"><use href="#i-globe"/></svg>Languages</li>
       </ul>
 
     </aside>
