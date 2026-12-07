@@ -133,18 +133,16 @@
   .two > div + div { border-left: 1px solid var(--line); padding-left: 2rem; }
   .pills { display: flex; flex-wrap: wrap; gap: .35rem; }
   .pills li { display: inline-flex; align-items: center; white-space: nowrap; padding: .2rem .65rem; border: 1px solid var(--olive-line); border-radius: 999px; background: var(--olive-2); font-size: .82rem; line-height: 1.3; }
-  .side-h .ring--gold { background: var(--gold); border-color: var(--gold); color: var(--olive); }
-  .certs li { display: flex; gap: .6rem; align-items: flex-start; padding: .22rem 0 .22rem .6rem; border-left: 2px solid var(--gold); margin-bottom: .2rem; font-size: .84rem; font-weight: 600; line-height: 1.3; color: #fff; }
-  .certs svg.i { font-size: 1.05rem; color: var(--gold); margin-top: .08rem; }
-  .certs small { display: block; color: var(--side-muted); font-size: .76rem; font-weight: 400; }
+  .main-h .dot--gold { background: var(--gold); color: var(--olive); }
+  .certs { display: grid; grid-template-columns: 1fr 1fr; gap: .4rem .6rem; }
+  .certs li { display: flex; gap: .55rem; align-items: center; background: var(--olive); color: #fff; border-left: 3px solid var(--gold); border-radius: .35rem; padding: .32rem .7rem; font-size: .86rem; font-weight: 600; line-height: 1.25; }
+  .certs svg.i { font-size: 1.15rem; color: var(--gold); flex: none; }
+  .certs small { display: block; color: var(--gold-soft); font-size: .76rem; font-weight: 400; }
   .certs a { border-bottom: 1px solid rgba(201,160,99,.8); transition: color .15s; }
   .certs a:hover { color: var(--gold); }
-  .edu { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; }
-  .edu::before { display: none; }
-  .edu > li { display: block; padding: .1rem 0 0 .8rem; border-left: 2px solid var(--gold); }
-  .edu > li::before { display: none; }
-  .edu .when { display: block; font-weight: 600; color: #9a7337; }
-  .edu h3 { font-size: .92rem; }
+  .sedu li { padding: .15rem 0 .15rem .65rem; border-left: 2px solid var(--gold); margin-bottom: .4rem; font-size: .86rem; font-weight: 600; line-height: 1.3; color: #fff; }
+  .sedu .when { color: var(--gold); margin-right: .35rem; }
+  .sedu small { display: block; color: var(--side-muted); font-size: .76rem; font-weight: 400; }
   .langs { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
   .langs li { border: 1px solid var(--olive-line); border-radius: .4rem; padding: .35rem .55rem; font-size: .86rem; line-height: 1.3; }
   .langs b { display: block; font-weight: 600; }
@@ -198,7 +196,7 @@
     html:not(.pdf) .quote { padding: 1.25rem 1.5rem; }
     html:not(.pdf) .two { grid-template-columns: 1fr; gap: 1.5rem; }
     html:not(.pdf) .two > div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 1.5rem; }
-    html:not(.pdf) .edu { grid-template-columns: 1fr; }
+    html:not(.pdf) .certs { grid-template-columns: 1fr; }
   }
   @media (max-width: 480px) {
     html:not(.pdf) .traits { grid-template-columns: 1fr; }
@@ -294,6 +292,13 @@
         <li>Analytical thinking<span class="bar"><i style="--v:80%"></i></span></li>
       </ul>
 
+      <div class="side-h"><span class="ring"><svg class="i"><use href="#i-cap"/></svg></span><h2>Education</h2></div>
+      <ul class="sedu">
+        <li><span class="when">2017</span>Master's, Brand Management<small>New Bulgarian University, Sofia</small></li>
+        <li><span class="when">2014</span>Bachelor's, Psychology<small>Social and Organizational Psychology · New Bulgarian University</small></li>
+        <li><span class="when">2008 – 2014</span>Psychodrama Therapist, assistant level<small>Chiron, Bulgaria · 800+ practice hours since 2008</small></li>
+      </ul>
+
       <div class="side-h"><span class="ring"><svg class="i"><use href="#i-globe"/></svg></span><h2>Languages</h2></div>
       <ul class="langs">
         <li><b>Bulgarian</b><small>Native</small></li>
@@ -310,14 +315,6 @@
             <li>Jira &amp; Confluence</li>
             <li>Google Workspace</li>
         </ul>
-
-      <div class="side-h"><span class="ring ring--gold"><svg class="i"><use href="#i-award"/></svg></span><h2>Certificates</h2></div>
-      <ul class="certs">
-            <li><svg class="i"><use href="#i-award"/></svg><span><a href="assets/certs/professional-scrum-master-i.pdf">Professional Scrum Master I</a><small>Scrum.org · 05.2020</small></span></li>
-            <li><svg class="i"><use href="#i-award"/></svg><span>Agile Software Development with Scrum<small>SoftUni · 05.2020</small></span></li>
-            <li><svg class="i"><use href="#i-award"/></svg><span>IT for IT Recruiters<small>MNKnowledge · 06.2015</small></span></li>
-            <li><svg class="i"><use href="#i-award"/></svg><span>Assistant Psychotherapist<small>Kamino Center · since 03.2026</small></span></li>
-          </ul>
 
       <div class="side-h"><span class="ring"><svg class="i"><use href="#i-masks"/></svg></span><h2>Beyond HR</h2></div>
       <ul class="beyond">
@@ -379,13 +376,14 @@
         </ol>
       </section>
 
-      <section class="block" aria-labelledby="edu-h">
-        <div class="main-h"><span class="dot"><svg class="i"><use href="#i-cap"/></svg></span><h2 id="edu-h">Education</h2></div>
-        <ol class="tl edu">
-          <li><span class="when">2017</span><div><h3>Master's, Brand Management</h3><p class="org">New Bulgarian University, Sofia</p></div></li>
-          <li><span class="when">2014</span><div><h3>Bachelor's, Psychology</h3><p class="org">Social and Organizational Psychology · New Bulgarian University, Sofia</p></div></li>
-          <li><span class="when">2008 – 2014</span><div><h3>Psychodrama Therapist, assistant level</h3><p class="org">Chiron, Bulgaria · 800+ practice hours since 2008</p></div></li>
-        </ol>
+      <section class="block" aria-labelledby="cert-h">
+        <div class="main-h"><span class="dot dot--gold"><svg class="i"><use href="#i-award"/></svg></span><h2 id="cert-h">Certificates</h2></div>
+        <ul class="certs">
+            <li><svg class="i"><use href="#i-award"/></svg><span><a href="assets/certs/professional-scrum-master-i.pdf">Professional Scrum Master I</a><small>Scrum.org · 05.2020</small></span></li>
+            <li><svg class="i"><use href="#i-award"/></svg><span>Agile Software Development with Scrum<small>SoftUni · 05.2020</small></span></li>
+            <li><svg class="i"><use href="#i-award"/></svg><span>IT for IT Recruiters<small>MNKnowledge · 06.2015</small></span></li>
+            <li><svg class="i"><use href="#i-award"/></svg><span>Assistant Psychotherapist<small>Kamino Center · since 03.2026</small></span></li>
+          </ul>
       </section>
 
       <blockquote class="quote"><span class="q" aria-hidden="true">&ldquo;</span><p>When a manager brings me a conflict, I first listen for what sits under the complaint. Then we decide together what to do.</p></blockquote>
