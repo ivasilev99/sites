@@ -1,13 +1,13 @@
 # Velko Penev – CV site
 
-A multi-page personal site plus a one-page CV, in navy (taken from the portrait background) and gold.
+A multi-page personal site plus a CV page, in navy (taken from the portrait background) and gold.
 
 Pages (`website/`):
 - `index.html` – home: hero, what I do, numbers, recent roles, quote, contact band
 - `about.html` – story, education, certificates (PSM I opens in a popup), languages, work outside the office
 - `experience.html` – full career timeline, expertise, HR systems
 - `approach.html` – four working habits, psychotherapy practice
-- `cv.html` – the one-page CV; opening it with `?pdf` scales it to exactly one A4 page
+- `cv.html` – the CV page; opening it with `?pdf` lays it out as the two-page A4 PDF (text 9–11 pt, headings about 19 pt)
 - `contact.html` – email, LinkedIn, CV download and an email panel (Open email / Copy address); no mail server needed
 
 Build:

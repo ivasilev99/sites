@@ -154,9 +154,54 @@
   /* ---------- the A4 PDF: the same page, scaled to 794 x 1123 px ---------- */
   @page { size: A4; margin: 0; }
   html.pdf { font-size: 10.587px; }
-  html.pdf body { background: var(--paper); }
+  html.pdf body { background: linear-gradient(90deg, var(--olive) 27.5rem, var(--paper) 27.5rem); }
   html.pdf .page { margin: 0; width: 75rem; height: 106.07rem; box-shadow: none; display: flex; flex-direction: column; }
   html.pdf .cols { flex: 1; min-height: 0; }
+
+  /* PDF type scale (1rem = 7.94pt): text 9-11pt, headings 19pt, so the CV runs to two A4 pages */
+  html.pdf .page { height: auto; min-height: 204rem; }
+  html.pdf .hero { height: 45rem; flex: none; }
+  html.pdf .ribbon { font-size: 1.2rem; }
+  html.pdf .hero__text { width: 32rem; }
+  html.pdf .hero__lead { font-size: 1.35rem; max-width: 31rem; }
+  html.pdf .traits { gap: 1.1rem; }
+  html.pdf .trait svg.i { font-size: 2.4rem; }
+  html.pdf .trait b { font-size: 1.2rem; }
+  html.pdf .trait small { font-size: 1.15rem; }
+  html.pdf .cols { grid-template-columns: 27.5rem 1fr; }
+  html.pdf .side, html.pdf .main { -webkit-box-decoration-break: clone; box-decoration-break: clone; padding-top: 2.4rem; }
+  html.pdf .main { padding-bottom: 2.4rem; }
+  html.pdf .side-h, html.pdf .main-h { gap: 1rem; break-after: avoid; }
+  html.pdf .side-h { margin: 2rem 0 1rem; }
+  html.pdf .side-h:first-child { margin-top: 0; }
+  html.pdf .main-h { margin-bottom: 1.1rem; }
+  html.pdf .side-h .ring, html.pdf .main-h .dot { width: 3.1rem; height: 3.1rem; font-size: 1.6rem; }
+  html.pdf .side-h h2, html.pdf .main-h h2 { font-family: Oswald, sans-serif; font-weight: 500; font-size: 2.35rem; letter-spacing: .03em; line-height: 1.15; white-space: nowrap; }
+  html.pdf .main-h h2::after { width: 2.4rem; height: 3px; }
+  html.pdf .side p, html.pdf .main p.lead { font-size: 1.3rem; line-height: 1.55; }
+  html.pdf .contact li, html.pdf .checks li, html.pdf .bars li { font-size: 1.25rem; padding: .25rem 0; }
+  html.pdf .contact svg.i, html.pdf .checks svg.i { font-size: 1.35rem; }
+  html.pdf .bars li { grid-template-columns: 1fr 7rem; }
+  html.pdf .bars small { font-size: 1.15rem; }
+  html.pdf .beyond li { font-size: 1.15rem; }
+  html.pdf .beyond svg.i { font-size: 2.6rem; }
+  html.pdf .quote p { font-size: 1.3rem; }
+  html.pdf .quote .q { font-size: 4.4rem; }
+  html.pdf .block { padding-bottom: 1.6rem; margin-bottom: 1.6rem; }
+  html.pdf .tl::before { left: 11.45rem; }
+  html.pdf .tl > li { grid-template-columns: 10.5rem 1fr; padding-bottom: 1.1rem; break-inside: avoid; }
+  html.pdf .tl > li::before { left: 11.1rem; top: .45rem; }
+  html.pdf .tl .when, html.pdf .tl .org { font-size: 1.15rem; }
+  html.pdf .tl h3 { font-size: 1.4rem; }
+  html.pdf .tl ul.b { margin-top: .3rem; }
+  html.pdf .tl ul.b li { font-size: 1.25rem; line-height: 1.5; padding-left: 1.2rem; }
+  html.pdf .tl ul.b li::before { top: .8rem; }
+  html.pdf .two { break-inside: avoid; }
+  html.pdf .dots li, html.pdf .certs li { font-size: 1.25rem; padding: .25rem 0; }
+  html.pdf .dots .d i { width: .8rem; height: .8rem; }
+  html.pdf .certs small { font-size: 1.15rem; }
+  html.pdf .certs svg.i { font-size: 1.35rem; }
+  html.pdf .credit { font-size: 1.15rem; }
   @media print { html:not(.pdf) .screen-only { display: none; } html:not(.pdf) .page { margin: 0; box-shadow: none; } }
 
   /* ---------- tablets and phones (never the PDF) ---------- */
