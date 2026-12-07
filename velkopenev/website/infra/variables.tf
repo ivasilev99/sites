@@ -6,7 +6,7 @@ variable "region" {
 
 variable "aws_profile" {
   type    = string
-  default = "ivasilev"
+  default = "velkopenev"
 }
 
 variable "domain" {
