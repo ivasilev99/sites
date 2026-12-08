@@ -84,8 +84,11 @@ h2.h-section { font-family: var(--display); font-weight: 500; text-transform: up
 .on-dark .link { color: #fff; }
 
 /* ---------- header ---------- */
-.site-header { position: sticky; top: 0; z-index: 50; background: rgba(15,37,54,.97); color: #fff; transition: box-shadow .3s, background-color .3s; }
-.site-header.is-scrolled { box-shadow: 0 10px 30px -12px rgba(0,0,0,.5); background: rgba(10,26,39,.94); backdrop-filter: saturate(140%) blur(10px); }
+.site-header { position: sticky; top: 0; z-index: 50; color: #fff; transition: box-shadow .3s; }
+/* blur sits on a pseudo-element: backdrop-filter on the header itself would trap the fixed mobile menu inside the 76px bar */
+.site-header::before { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(15,37,54,.97); transition: background-color .3s; }
+.site-header.is-scrolled { box-shadow: 0 10px 30px -12px rgba(0,0,0,.5); }
+.site-header.is-scrolled::before { background: rgba(10,26,39,.94); -webkit-backdrop-filter: saturate(140%) blur(10px); backdrop-filter: saturate(140%) blur(10px); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 76px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; }
 .brand__mark { position: relative; width: 42px; height: 42px; border-radius: 10px; background: var(--navy-3); border: 1.5px solid var(--gold); display: flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 500; font-size: 19px; letter-spacing: .04em; color: #fff; line-height: 1; transition: background-color .3s; }
